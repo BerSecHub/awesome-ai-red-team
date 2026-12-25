@@ -189,7 +189,7 @@ The maps you scope, threat-model, and write reports against.
 - **[OWASP AI Exchange](https://owaspai.org/)** — 300+ page living reference mapping AI threats to controls and standards (ISO/IEC, EU AI Act).
 - **[CSA MAESTRO](https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro)** — 7-layer threat-modeling method for agentic systems.
 - **[MIT AI Risk Repository](https://airisk.mit.edu/)** — Living catalog of AI risks with causal and domain taxonomies.
-- **[OWASP AIVSS — AI Vulnerability Scoring System](https://vineethsai.github.io/aivss/)** — Emerging CVSS-equivalent for scoring AI/agentic vulns. Rate findings consistently in reports.
+- **[OWASP AIVSS](https://aivss.owasp.org/)** — Severity score for agentic AI vulns: starts from CVSS v4.0, adds what the agent changes. v1.0 has a free [calculator](https://aivss.owasp.org/calculator/); answer "insufficient evidence" and you get a range, not a guess.
 - **[OWASP GenAI Red Teaming Guide](https://genai.owasp.org/resource/genai-red-teaming-guide/)** — Engagement structure across model, implementation, infrastructure, and runtime. The test-plan skeleton, not a payload list.
 - **[Lessons from red teaming 100 GenAI products (Microsoft)](https://www.microsoft.com/en-us/security/blog/2025/01/13/3-takeaways-from-red-teaming-100-generative-ai-products/)** — What Microsoft's AI red team actually found across 100 products, and how they wrote it up. Read it before you file the report.
 - **[EU AI Act](https://artificialintelligenceact.eu/)** — The regulation reshaping AI risk/compliance in the EU. Know it for client engagements.
