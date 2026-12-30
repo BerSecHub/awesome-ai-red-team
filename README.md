@@ -673,6 +673,7 @@ Hands-on reps. Where you actually build the skill.
 - **[LLMail-Inject (Microsoft)](https://microsoft.github.io/llmail-inject)** — Adaptive prompt-injection challenge: sneak instructions past defenses in a simulated LLM email client. Real evasion, real dataset.
 - **[The Great Escape (Pangea)](https://escape.pangea.cloud)** — Multi-room LLM prompt-injection escape challenge with prize pools — jailbreak your way out room by room.
 - **[Invariant Agent CTF (Challenge 24)](https://invariantlabs.ai/play-ctf-challenge-24)** — Hosted agent-security CTF from the MCP-security crew — practice injection + tool abuse on a real tool-using agent.
+- **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** — Browser terminal infiltration CTF: drive a simulated shell (`connect` · `cat` · `submit`) through 5 layers of `vibe.corp` and 4,375 challenges drawn from 125 tracks, with hints, EN/KO, free and MIT-licensed. Pairs with the repo's 75-section AI-era hacking curriculum.
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
